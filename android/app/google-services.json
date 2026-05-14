@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076974950456",
+    "project_id": "insertfire-af8e7",
+    "storage_bucket": "insertfire-af8e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076974950456:android:2ab4f29dcdf7724bb6eecd",
+        "android_client_info": {
+          "package_name": "com.example.beyo_insert"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5FbU0yk1TH6vXGmU0C1u9WWRSUkeHYLg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
